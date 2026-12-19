@@ -86,7 +86,7 @@ export default {
                         <p class="error" v-for="error of errors">{{ error }}</p>
                     </div>
                     <div class="og">
-                        <p class="type-label-md">Websites: learningaboutgeometry.untitledpresentation.workers.dev and learningaboutsocietyaamethystflamewallts2darkodysseygrieftidal.untitledpresentation.workers.dev</a></p>
+                        <p class="type-label-md">Websites: learningaboutgeometry.untitledpresentation.workers.dev and learningaboutsocietyaamethystflamewallts2darkodysseygrieftidal.untitledpresentation.workers.dev, GitHub repository at github.com/JimothyBobertson/TheChromebookList</a></p>
                     </div>
                     <template v-if="editors">
                         <h3>List Editors</h3>
