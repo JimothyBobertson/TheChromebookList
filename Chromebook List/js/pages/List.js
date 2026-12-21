@@ -111,7 +111,7 @@ export default {
                     </p>
       
 <p>
-                        All the level rankings are based on their GD Demon Ladder (GDDL) tier, not the in-game ranking (ex. a medium demon can be harder than a hard demon, according to GDDL.)
+                        All the level rankings are based on their GD Demon Ladder (GDDL) tier, shown in the parentheses besides the level name. (ex. Bloodbath (23.98) <- GDDL TIER)
                     </p>
 
 
