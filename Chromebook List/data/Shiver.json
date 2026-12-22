@@ -8,6 +8,11 @@
     "percentToQualify": "100",
     "password": "Free Copy",
     "records": [
-
+{
+    "user": "Timothy",
+            "link": "hhttps://www.youtube.com/watch?v=TRcvzgpTMO8",
+            "percent": 100,
+            "hz": "60"
+}
     ]
 }
