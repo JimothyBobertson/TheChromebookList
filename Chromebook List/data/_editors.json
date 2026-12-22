@@ -1,11 +1,11 @@
 [
     {
-        "role": "admin",
+        "role": "owner",
         "name": "Timothy",
         "link": "https://www.youtube.com/@HiTimothyO"
     },
     {
-        "role": "creator",
+        "role": "dev",
         "name": "The Sh*tty List"
         "link": "https://www.youtube.com/@TheShittyList"
     }
