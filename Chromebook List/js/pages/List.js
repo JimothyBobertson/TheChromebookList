@@ -109,6 +109,11 @@ export default {
                     <p>
                         Non-demon levels and platformers are not accepted.
                     </p>
+                    <p>
+                        In addition, no extrenal software is allowed (usb keyboards, a non-school chromebook, stuff like that.)
+                    </p>
+                    <p>
+                
       
 <p>
                         All the level rankings are based on their GD Demon Ladder (GDDL) tier, shown in the parentheses besides the level name. (ex. Bloodbath (23.98) <- GDDL TIER)
